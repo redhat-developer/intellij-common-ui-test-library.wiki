@@ -40,7 +40,7 @@ repositories {
 }
 ```
 
-## STEP 3: Run and close the IntelliJ Idea before and after all the UI tests
+## STEP 3: Run and close the IntelliJ IDEA before and after all the UI tests
 ```
 private static RemoteRobot robot;
 
