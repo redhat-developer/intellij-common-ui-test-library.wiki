@@ -3,7 +3,7 @@
 ./gradlew publishToMavenLocal
 ```
 
-## STEP 2: Extend the build.gradle file of the IntelliJ Plugin repo
+## STEP 2: Extend the build.gradle file of the IntelliJ Plugin repository
 
 ```
 sourceSets {
