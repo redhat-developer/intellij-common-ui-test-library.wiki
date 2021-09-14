@@ -1,4 +1,3 @@
-## Structure of this shared library
 The most important part of the shared library is in the **com.redhat.devtools.intellij.commonUiTestLibrary** package.
 
 
