@@ -7,4 +7,5 @@ The most important part of the shared library is in the **com.redhat.devtools.in
 ## Class UITestRunner
 
 
-JUnit UI tests to test this shared library
+## JUnit UI tests to test this shared library
+All the tools (both fixtures and utils) included in this project are covert by JUnit 5 tests. Those tests are included into github actions and started with every created pull request.
