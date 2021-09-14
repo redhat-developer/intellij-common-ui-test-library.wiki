@@ -1,4 +1,4 @@
-### Add this library to an existing IntelliJ Plugin project
+## Add this library to an existing IntelliJ Plugin project
 
 1) Install the plugin to your local maven repository (use Java 8 to run the following cmd)
 ```
