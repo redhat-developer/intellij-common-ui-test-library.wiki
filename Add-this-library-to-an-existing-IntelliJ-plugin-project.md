@@ -3,7 +3,7 @@
 ./gradlew publishToMavenLocal
 ```
 
-## STEP 2: Extend the build.gradle file of the IntelliJ Plugin repository
+## STEP 2: Extend the build.gradle file of your IntelliJ plugin project to be able to work with this UI test library
 
 ```
 sourceSets {
