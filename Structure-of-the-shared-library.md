@@ -3,8 +3,16 @@ The most important part of the shared library is in the **com.redhat.devtools.in
 
 
 ## Package fixtures
+
 ## Package utils
+
 ## Class UITestRunner
+* Class containing static methods for starting and closing IntelliJ for UI tests
+* Class containing public enum IdeaVersion defining supported IntelliJ IDEA versions
+* Class containing other public methods to work with the IntelliJ
+   * getIdeaVersion()
+   * getRemoteRobot()
+   * getRemoteRobotConnection()
 
 
 ## JUnit UI tests to test this shared library
