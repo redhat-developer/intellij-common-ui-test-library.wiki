@@ -1,9 +1,9 @@
-## 1) Install the plugin to your local maven repository (use Java 8 to run the following cmd)
+## STEP 1: Install the plugin to your local maven repository (use Java 8 to run the following cmd)
 ```
 ./gradlew publishToMavenLocal
 ```
 
-## 2) Extend the build.gradle file of the IntelliJ Plugin repo
+## STEP 2: Extend the build.gradle file of the IntelliJ Plugin repo
 
 ```
 sourceSets {
@@ -40,7 +40,7 @@ repositories {
 }
 ```
 
-## 3) Run and close the IntelliJ Idea before and after all the UI tests
+## STEP 3: Run and close the IntelliJ Idea before and after all the UI tests
 ```
 private static RemoteRobot robot;
 
