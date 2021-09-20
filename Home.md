@@ -12,6 +12,6 @@ Please submit an [issue](https://github.com/redhat-developer/intellij-common-ui-
 Feel free to contribute to this project! You are free to create [issues](https://github.com/redhat-developer/intellij-common-ui-test-library/issues) and [pull requests](https://github.com/redhat-developer/intellij-common-ui-test-library/pulls).
 
 ## License
-This project is licensed under the [Eclipse Public License - v 2.0](https://www.eclipse.org/legal/epl-v20.html).
+This project is licensed under the [Eclipse Public License - v 2.0](https://www.eclipse.org/legal/epl-v20.html) license.
 
 
