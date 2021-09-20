@@ -60,3 +60,4 @@ public static void closeIde() {
 ```
 
 ## STEP 3: Use any provided tool to create your own UI tests
+For more information study the library structure.
