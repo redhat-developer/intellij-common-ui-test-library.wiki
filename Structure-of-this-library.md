@@ -1,9 +1,8 @@
 ### Package fixtures
-
+Fixture is a representation for a page object. Using a fixture it is able to access IntelliJ IDEA UI and interact with it.
 
 ### Package utils
 This package contains several classes with methods and constants that are used by the library. You can find here utils for taking screenshots, transforming Remote-Robot labels into String or constants representing button labels.
-
 
 ### Class UITestRunner
 * Class contains static methods for starting and closing IntelliJ IDEA for UI tests
