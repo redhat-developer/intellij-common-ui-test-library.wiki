@@ -1,4 +1,4 @@
-## STEP 1: Extend the build.gradle file of your IntelliJ plugin project to be able to work with this library
+## STEP 1: Extend the build.gradle file of your IntelliJ plugin project
 
 ```
 repositories {
