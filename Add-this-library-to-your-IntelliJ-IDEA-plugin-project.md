@@ -59,4 +59,4 @@ public static void closeIde() {
 }
 ```
 
-## STEP 3: Use any fixture or util to create your own tests
+## STEP 3: Use any provided tool to create your own UI tests
