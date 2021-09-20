@@ -9,9 +9,7 @@ Welcome to the IntelliJ IDEA UI test library wiki! Here you'll find several piec
 Please submit an [issue](https://github.com/redhat-developer/intellij-common-ui-test-library/issues) to this project.
 
 ## Contributing
-
-
-
+Feel free to contribute to this project!
 
 ## License
 This project is licensed under the [Eclipse Public License - v 2.0](https://www.eclipse.org/legal/epl-v20.html).
