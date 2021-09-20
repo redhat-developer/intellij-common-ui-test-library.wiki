@@ -1,15 +1,14 @@
 ### Package fixtures
-**Package:** com.redhat.devtools.intellij.commonUiTestLibrary.fixtures
 
 
 ### Package utils
-**Package:** com.redhat.devtools.intellij.commonUiTestLibrary.utils
+This package contains several classes with methods and constants that are used by the library. You can find here utils for taking screenshots, transforming Remote-Robot labels into String or constants representing button labels.
 
 
 ### Class UITestRunner
-* Class containing static methods for starting and closing IntelliJ for UI tests
-* Class containing public enum IdeaVersion defining supported IntelliJ IDEA versions
-* Class containing other public methods to work with the IntelliJ
+* Class contains static methods for starting and closing IntelliJ IDEA for UI tests
+* Class contains public enum IdeaVersion defining supported IntelliJ IDEA versions
+* Class contains other public methods to work with the IntelliJ
    * getIdeaVersion()
    * getRemoteRobot()
    * getRemoteRobotConnection()
