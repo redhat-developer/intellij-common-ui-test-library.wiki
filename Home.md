@@ -9,7 +9,7 @@ Feel free to contribute to this project! You can create [issues](https://github.
 ## License
 This project is licensed under the [Eclipse Public License - v 2.0](https://www.eclipse.org/legal/epl-v20.html) license.
 
-## Adding this Library to your IntelliJ IDEA Plugin Project
+## Adding This Library to Your IntelliJ IDEA Plugin Project
 To find out how you can add this library to your IntelliJ IDEA Plugin Project see the [Adding this Library to your IntelliJ IDEA Plugin Project](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/Adding-this-Library-to-your-IntelliJ-IDEA-Plugin-Project) wiki page.
 
 ## Repository Structure
