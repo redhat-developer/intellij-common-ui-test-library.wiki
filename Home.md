@@ -1,6 +1,5 @@
 Welcome to the IntelliJ IDEA UI test library wiki! Here you'll find several pieces of information and advices on how to use and contribute to this library. See the wiki pages structure:
 
-* [Add this Library to your IntelliJ IDEA Plugin Project](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/Add-this-Library-to-your-IntelliJ-IDEA-Plugin-Project)
 * [Structure of this library](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/Structure-of-this-library)
 
 ## Any Suggestions or Questions?
@@ -13,5 +12,8 @@ Feel free to contribute to this project! You can create [issues](https://github.
 This project is licensed under the [Eclipse Public License - v 2.0](https://www.eclipse.org/legal/epl-v20.html) license.
 
 ## Adding this Library to your IntelliJ IDEA Plugin Project
+
+
+[s](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/Adding-this-Library-to-your-IntelliJ-IDEA-Plugin-Project)
 
 
