@@ -1,9 +1,10 @@
-**Package:** com.redhat.devtools.intellij.commonUiTestLibrary
-
-
 ### Package fixtures
+**Package:** com.redhat.devtools.intellij.commonUiTestLibrary.fixtures
+
 
 ### Package utils
+**Package:** com.redhat.devtools.intellij.commonUiTestLibrary.utils
+
 
 ### Class UITestRunner
 * Class containing static methods for starting and closing IntelliJ for UI tests
