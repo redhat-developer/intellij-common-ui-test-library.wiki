@@ -1,4 +1,4 @@
-**Package:** **com.redhat.devtools.intellij.commonUiTestLibrary**
+**Package:** com.redhat.devtools.intellij.commonUiTestLibrary
 
 
 ### Package fixtures
