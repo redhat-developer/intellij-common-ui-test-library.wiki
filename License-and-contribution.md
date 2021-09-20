@@ -7,4 +7,4 @@ Feel free to contribute to this project! This project is distributed under the f
 
 Please note that you need to add JUnit 5 tests to test every new functionality you want to add to this library. Please see the
 
-[JUnit testing of this library](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/JUnit-testing-of-this-library) section to now more about the testing.
+[JUnit testing of this library](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/JUnit-Testing-of-this-Library) section to now more about the testing.
