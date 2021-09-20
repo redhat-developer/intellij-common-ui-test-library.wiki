@@ -1,11 +1,17 @@
-## STEP 1: Install the plugin to your local maven repository (use Java 8 to run the following cmd)
-```
-./gradlew publishToMavenLocal
-```
-
-## STEP 2: Extend the build.gradle file of your IntelliJ plugin project to be able to work with this UI test library
+## STEP 1: Extend the build.gradle file of your IntelliJ plugin project to be able to work with this library
 
 ```
+repositories {
+    mavenLocal()
+    mavenCentral()
+    maven {
+        url 'https://repository.jboss.org/nexus/content/repositories/snapshots'
+    }
+    maven {
+        url 'https://repository.jboss.org/nexus/content/groups/public'
+    }
+}
+
 sourceSets {
     integrationTest {
         java.srcDir file('src/it/java')
@@ -40,7 +46,7 @@ repositories {
 }
 ```
 
-## STEP 3: Run and close the IntelliJ IDEA before and after all the UI tests
+## STEP 2: Run and close the IntelliJ IDEA before and after all the UI tests
 ```
 private static RemoteRobot robot;
 
