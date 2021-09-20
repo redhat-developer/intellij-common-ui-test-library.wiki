@@ -60,4 +60,4 @@ public static void closeIde() {
 ```
 
 ## STEP 3: Use any provided tool to create your own UI tests
-For more information study the library structure.
+For more information study the [structure of this library](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/Structure-of-this-library).
