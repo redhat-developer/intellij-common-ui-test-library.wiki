@@ -58,3 +58,5 @@ public static void closeIde() {
     UITestRunner.closeIde();
 }
 ```
+
+## STEP 3: Use any fixture or util to create your own tests
