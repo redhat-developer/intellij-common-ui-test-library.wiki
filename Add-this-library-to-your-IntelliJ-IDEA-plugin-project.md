@@ -50,7 +50,7 @@ private static RemoteRobot robot;
 
 @BeforeAll
 public static void runIdeForUiTests() {
-    robot = UITestRunner.runIde("IC-2020.3", 8580);
+    robot = UITestRunner.runIde(UITestRunner.IdeaVersion.V_2020_3, 8580);
 }
 
 @AfterAll
