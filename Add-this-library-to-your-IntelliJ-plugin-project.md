@@ -2,8 +2,6 @@
 
 ```
 repositories {
-    mavenLocal()
-    mavenCentral()
     maven {
         url 'https://repository.jboss.org/nexus/content/repositories/snapshots'
     }
