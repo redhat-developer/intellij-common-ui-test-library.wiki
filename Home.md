@@ -1,4 +1,4 @@
-Welcome to the IntelliJ IDEA UI test library wiki! Here you'll find several pieces of information and advices on how to use and contribute to this library. See the wiki pages structure.
+Welcome to the IntelliJ IDEA UI test library wiki! Here you'll find several pieces of information and advices on how to use and contribute to this library. See the wiki pages structure:
 
 * [Add this Library to your IntelliJ IDEA Plugin Project](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/Add-this-Library-to-your-IntelliJ-IDEA-Plugin-Project)
 * [JUnit Testing of this Library](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/JUnit-Testing-of-this-Library)
