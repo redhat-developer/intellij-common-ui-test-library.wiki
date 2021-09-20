@@ -1,4 +1,4 @@
-The most important part of the shared library is in the **com.redhat.devtools.intellij.commonUiTestLibrary** package.
+**Package:** **com.redhat.devtools.intellij.commonUiTestLibrary**
 
 
 ### Package fixtures
