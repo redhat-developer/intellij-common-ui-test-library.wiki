@@ -1,4 +1,4 @@
-## STEP 1: Extend the build.gradle file of your IntelliJ plugin project
+## STEP 1: Extend the build.gradle File of your IntelliJ IDEA Plugin Project
 
 ```
 repositories {
@@ -44,7 +44,7 @@ repositories {
 }
 ```
 
-## STEP 2: Run and close the IntelliJ IDEA before and after all the UI tests
+## STEP 2: Run and Close the IntelliJ IDEA before and after all the UI Tests
 ```
 private static RemoteRobot robot;
 
@@ -59,5 +59,5 @@ public static void closeIde() {
 }
 ```
 
-## STEP 3: Use any provided tool to create your own UI tests
+## STEP 3: Use any Provided Tool to Create your own UI Tests
 For more information see the [Repository Structure](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/Repository-Structure) page.
