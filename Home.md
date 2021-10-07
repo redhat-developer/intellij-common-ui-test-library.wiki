@@ -3,9 +3,6 @@ Welcome to the IntelliJ IDEA UI test library wiki! Here you'll find several piec
 ## Any Suggestions or Questions?
 Please submit an [issue](https://github.com/redhat-developer/intellij-common-ui-test-library/issues) to this project.
 
-## License
-This project is licensed under the [Eclipse Public License - v 2.0](https://www.eclipse.org/legal/epl-v20.html) license.
-
 ## Contributing
 Feel free to contribute to this project! You can create [issues](https://github.com/redhat-developer/intellij-common-ui-test-library/issues) and [pull requests](https://github.com/redhat-developer/intellij-common-ui-test-library/pulls).
 
