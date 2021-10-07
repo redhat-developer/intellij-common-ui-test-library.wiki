@@ -8,6 +8,3 @@ Feel free to contribute to this project! You can create [issues](https://github.
 
 ## Adding This Library to Your IntelliJ IDEA Plugin Project
 To find out how you can add this library to your IntelliJ IDEA Plugin Project see the [Adding this Library to your IntelliJ IDEA Plugin Project](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/Adding-this-Library-to-your-IntelliJ-IDEA-Plugin-Project) wiki page.
-
-## Repository Structure
-To explore the details of repository structure see the [Repository Structure](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/Repository-Structure) wiki page.
