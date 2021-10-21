@@ -4,7 +4,7 @@ Welcome to the IntelliJ IDEA UI test library wiki! Here you'll find several piec
 Please submit an [issue](https://github.com/redhat-developer/intellij-common-ui-test-library/issues) to this project.
 
 ## Contributing
-Feel free to contribute to this project! There is a [contribution guide](./CONTRIBUTING.md) in the root of this project.
+Feel free to contribute to this project! There is a [contribution guide](https://github.com/redhat-developer/intellij-common-ui-test-library/blob/main/CONTRIBUTING.md) in the root of this project.
 
 ## Adding This Library to Your IntelliJ IDEA Plugin Project
 To find out how you can add this library to your IntelliJ IDEA Plugin Project see the [Adding this Library to your IntelliJ IDEA Plugin Project](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/Adding-this-Library-to-your-IntelliJ-IDEA-Plugin-Project) wiki page.
