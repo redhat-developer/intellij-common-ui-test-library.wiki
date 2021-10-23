@@ -10,10 +10,10 @@ Please submit an [issue](https://github.com/redhat-developer/intellij-common-ui-
 Feel free to contribute to this project! See the [contribution guide](https://github.com/redhat-developer/intellij-common-ui-test-library/blob/main/CONTRIBUTING.md) for more details.
 
 ## Quick setup
-To find out how you can add this library to your IntelliJ IDEA Plugin Project see the [Adding this Library to your IntelliJ IDEA Plugin Project](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/Adding-this-Library-to-your-IntelliJ-IDEA-Plugin-Project) wiki page.
 
 
-## STEP 1: Extend the build.gradle File of Your IntelliJ IDEA Plugin Project
+
+### STEP 1: Extend the build.gradle File of Your IntelliJ IDEA Plugin Project
 
 ```
 repositories {
@@ -59,7 +59,7 @@ repositories {
 }
 ```
 
-## STEP 2: Run and Close the IntelliJ IDEA Before and After All the UI Tests
+### STEP 2: Run and Close the IntelliJ IDEA Before and After All the UI Tests
 ```
 private static RemoteRobot robot;
 
@@ -74,5 +74,5 @@ public static void closeIde() {
 }
 ```
 
-## STEP 3: Use Any Provided Tool to Create Your Own UI Tests
+### STEP 3: Use Any Provided Tool to Create Your Own UI Tests
 For more information see the [Repository Structure](https://github.com/redhat-developer/intellij-common-ui-test-library/wiki/Repository-Structure) wiki page.
