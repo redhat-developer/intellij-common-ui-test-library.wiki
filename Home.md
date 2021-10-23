@@ -1,4 +1,4 @@
-Welcome to the IntelliJ IDEA UI test library wiki! Here you'll find several pieces of information and advices on how to use and contribute to this library.
+Welcome to the IntelliJ IDEA UI test library wiki! Here you'll find several pieces of information and advices on how to setup, use and contribute to this library.
 
 ## Purpose of this project
 This project allows you to create automated UI tests for your IntelliJ IDEA plugin.
