@@ -26,7 +26,13 @@ repositories {
         url 'https://packages.jetbrains.team/maven/p/ij/intellij-dependencies'
     }
 }
-
+```
+```
+dependencies {
+    compile 'com.redhat.devtools.intellij:intellij-common-ui-test-library:0.0.3'
+}
+```
+```
 sourceSets {
     integrationTest {
         java.srcDir file('src/it/java')
@@ -46,9 +52,7 @@ task integrationTest(type: Test) {
     mustRunAfter test
 }
 
-dependencies {
-    compile 'com.redhat.devtools.intellij:intellij-common-ui-test-library:0.0.3'
-}
+
 
 runIdeForUiTests {
     systemProperty "robot-server.port", System.getProperty("robot-server.port")
