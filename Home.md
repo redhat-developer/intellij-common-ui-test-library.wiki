@@ -84,6 +84,6 @@ public static void closeIde() {
 ```
 
 ## What next? Implement your first UI test!
-After you manage to setup this library to your project and successfully start and quit IntelliJ IDEA, there is no mor setup needed. Just start writing your UI tests!
+After you manage to setup this library to your project and successfully start and quit IntelliJ IDEA, there is no more setup needed. Just start writing your UI tests!
 
 TBD - example of fixtures etc.
