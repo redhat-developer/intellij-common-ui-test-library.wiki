@@ -22,6 +22,9 @@ repositories {
     maven {
         url 'https://repository.jboss.org/nexus/content/groups/public'
     }
+    maven {
+        url 'https://packages.jetbrains.team/maven/p/ij/intellij-dependencies'
+    }
 }
 
 sourceSets {
