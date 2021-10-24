@@ -56,7 +56,7 @@ runIdeForUiTests {
 ```
 
 ## Start and quit IntelliJ IDEA
-
+Use the following code to start IntelliJ before running the first UI test. The runIde() method not only starts the IDE for UI tests, it also returns reference to the Remote-Robot instance which will be useful later to access UI elements such as buttons, inputs etc.
 ```
 private static RemoteRobot robot;
 
@@ -66,6 +66,7 @@ public static void runIdeForUiTests() {
 }
 ```
 
+After executing all the UI tests you close the IDE by running the following command:
 ```
 @AfterAll
 public static void closeIde() {
@@ -74,5 +75,5 @@ public static void closeIde() {
 ```
 
 ## What next? Implement your first UI test!
-After you manage to setup this library to your project and successfully start and quit IntelliJ IDEA for UI tests, there is no mor setup needed. Just start writing your UI tests!
+After you manage to setup this library to your project and successfully start and quit IntelliJ IDEA, there is no mor setup needed. Just start writing your UI tests!
 
