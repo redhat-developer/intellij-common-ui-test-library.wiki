@@ -47,7 +47,7 @@ sourceSets {
 }
 ```
 
-### STEP #4: Adding tasks:
+### STEP #4: Adding tasks
 ```
 task integrationTest(type: Test) {
     useJUnitPlatform()
