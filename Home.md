@@ -10,9 +10,9 @@ Please submit an [issue](https://github.com/redhat-developer/intellij-common-ui-
 Feel free to contribute to this project! See the [contribution guide](https://github.com/redhat-developer/intellij-common-ui-test-library/blob/main/CONTRIBUTING.md) for more details.
 
 ## Quick setup
-The setup of this library is easy - just extend the build.gradle file as described in the following steps:
+The setup of this library is easy - just extend the **build.gradle** file as described in the following steps:
 
-### Extend the build.gradle File of Your IntelliJ IDEA Plugin Project
+### STEP #1: Adding repositories
 
 ```
 repositories {
@@ -27,11 +27,15 @@ repositories {
     }
 }
 ```
+
+### STEP #2: Adding dependencies
 ```
 dependencies {
     compile 'com.redhat.devtools.intellij:intellij-common-ui-test-library:0.0.3'
 }
 ```
+
+### STEP #3: Adding source sets
 ```
 sourceSets {
     integrationTest {
@@ -41,7 +45,10 @@ sourceSets {
         runtimeClasspath += output + compileClasspath
     }
 }
+```
 
+### STEP #4: Adding tasks:
+```
 task integrationTest(type: Test) {
     useJUnitPlatform()
     description = 'Runs the integration tests.'
@@ -51,8 +58,6 @@ task integrationTest(type: Test) {
     outputs.upToDateWhen { false }
     mustRunAfter test
 }
-
-
 
 runIdeForUiTests {
     systemProperty "robot-server.port", System.getProperty("robot-server.port")
