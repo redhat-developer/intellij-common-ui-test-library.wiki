@@ -13,7 +13,7 @@ Feel free to contribute to this project! See the [contribution guide](https://gi
 The setup of this library is easy - just extend the **build.gradle** file as described in the following steps:
 
 ### STEP #1: Adding repositories
-
+You need to add the following nexus and JetBrains repositories to access dependencies needed to run UI tests:
 ```
 repositories {
     maven {
@@ -29,6 +29,7 @@ repositories {
 ```
 
 ### STEP #2: Adding dependencies
+Add the following dependency:
 ```
 dependencies {
     compile 'com.redhat.devtools.intellij:intellij-common-ui-test-library:0.0.3'
@@ -36,6 +37,7 @@ dependencies {
 ```
 
 ### STEP #3: Adding source sets
+The following source set is needed to define where in your project will be your UI tests and resources located. The following example displays the 'src/it/java' location for java code of UI tests and the 'src/it/resources' location for resources:
 ```
 sourceSets {
     integrationTest {
