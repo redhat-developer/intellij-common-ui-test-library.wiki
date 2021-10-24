@@ -50,12 +50,6 @@ dependencies {
 runIdeForUiTests {
     systemProperty "robot-server.port", System.getProperty("robot-server.port")
 }
-
-repositories {
-    maven {
-        url 'https://packages.jetbrains.team/maven/p/ij/intellij-dependencies'
-    }
-}
 ```
 
 ## Implement your UI tests
