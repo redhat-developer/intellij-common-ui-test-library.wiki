@@ -10,7 +10,7 @@ Please submit an [issue](https://github.com/redhat-developer/intellij-common-ui-
 Feel free to contribute to this project! See the [contribution guide](https://github.com/redhat-developer/intellij-common-ui-test-library/blob/main/CONTRIBUTING.md) for more details.
 
 ## Quick setup
-The setup of this library is easy - just 
+The setup of this library is easy - just extend the build.gradle file as described in the following steps:
 
 ### Extend the build.gradle File of Your IntelliJ IDEA Plugin Project
 
