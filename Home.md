@@ -55,7 +55,8 @@ runIdeForUiTests {
 }
 ```
 
-## Implement your UI tests
+## Start and quit IntelliJ IDEA
+
 ```
 private static RemoteRobot robot;
 
@@ -63,7 +64,9 @@ private static RemoteRobot robot;
 public static void runIdeForUiTests() {
     robot = UITestRunner.runIde(UITestRunner.IdeaVersion.V_2020_3, 8580);
 }
+```
 
+```
 @AfterAll
 public static void closeIde() {
     UITestRunner.closeIde();
