@@ -75,7 +75,7 @@ public static void runIdeForUiTests() {
 }
 ```
 
-After executing all the UI tests you close the IDE by running the following command:
+After executing all the UI tests close the IDE by running the following command:
 ```
 @AfterAll
 public static void closeIde() {
