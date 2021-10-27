@@ -88,4 +88,16 @@ public static void closeIde() {
 ## What next? Implement your first UI test!
 After you manage to setup this library to your project and successfully start and quit IntelliJ IDEA, there is no more setup needed. Just start writing your UI tests!
 
-TBD - example of fixtures etc.
+### Create your first fixture
+Create an instance of a FlatWelcomeFrame class to an object which allows you to access the 'Welcome to IntelliJ IDEA' dialog
+```
+FlatWelcomeFrame flatWelcomeFrame = remoteRobot.find(FlatWelcomeFrame.class, Duration.ofSeconds(10));
+```
+
+### Use the fixture to access UI
+After you have the object, it can be used to access the UI - here is an example of clicking on the 'New Project' button:
+```
+flatWelcomeFrame.createNewProject();
+```
+
+
