@@ -100,6 +100,12 @@ After you have the object, it can be used to access the UI - here is an example 
 flatWelcomeFrame.createNewProject();
 ```
 
+### Use utilities
+This library provides several static utility methods for common actions. Here is an example of one useful transformation method:
+```
+String contentListStr = TextUtils.listOfRemoteTextToString(contentList);
+```
+
 ### Use any tool provided by Remote-Robot framework
 Besides the fixtures and utilities provided by this library you can use any tool from the [Remote-Robot](https://github.com/JetBrains/intellij-ui-test-robot) framework itself. 
 
