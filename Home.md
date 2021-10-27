@@ -100,4 +100,7 @@ After you have the object, it can be used to access the UI - here is an example 
 flatWelcomeFrame.createNewProject();
 ```
 
+### Use any tool provided by Remote-Robot framework
+Besides the fixtures and utilities provided by this library you can use any tool from the [Remote-Robot](https://github.com/JetBrains/intellij-ui-test-robot) framework itself. 
+
 
