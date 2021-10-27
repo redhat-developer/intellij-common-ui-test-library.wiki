@@ -1,7 +1,7 @@
 Welcome to the IntelliJ IDEA UI test library wiki! Here you'll find several pieces of information and advices on how to setup, use and contribute to this library.
 
 ## Purpose of this project
-This project allows you to create automated UI tests for your IntelliJ IDEA plugin. Using this project you are able to access UI elements such as buttons, inputs, item trees elements etc. and perform actions with them. Navigating through wizards, clicking on buttons or editing file content of newly created project could be automated using this project.
+This project allows you to create automated UI tests for your IntelliJ IDEA plugin project. Using this project you are able to access UI elements such as buttons, inputs, item trees elements etc. and perform actions with them. Navigating through wizards, clicking on buttons or editing file content of newly created project could be automated using this project.
 
 ## Any Suggestions or Questions?
 Please submit an [issue](https://github.com/redhat-developer/intellij-common-ui-test-library/issues) to this project.
