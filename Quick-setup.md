@@ -1,6 +1,6 @@
 The setup of this library is easy - just extend the **build.gradle** file as described in the following steps and you are ready to write your first UI test.
 
-## STEP #1: Adding repositories
+# STEP #1: Adding repositories
 You need to add the following nexus and JetBrains repositories:
 ```
 repositories {
@@ -16,7 +16,7 @@ repositories {
 }
 ```
 
-## STEP #2: Adding dependencies
+# STEP #2: Adding dependencies
 Add the following dependency:
 ```
 dependencies {
@@ -24,7 +24,7 @@ dependencies {
 }
 ```
 
-## STEP #3: Adding source sets
+# STEP #3: Adding source sets
 The following source set is needed to define where in your project will be your UI tests and resources located. The following example displays the 'src/it/java' location for java code of UI tests and the 'src/it/resources' location for resources:
 ```
 sourceSets {
@@ -37,7 +37,7 @@ sourceSets {
 }
 ```
 
-## STEP #4: Adding tasks
+# STEP #4: Adding tasks
 ```
 task integrationTest(type: Test) {
     useJUnitPlatform()
@@ -53,7 +53,7 @@ runIdeForUiTests {
     systemProperty "robot-server.port", System.getProperty("robot-server.port")
 }
 ```
-## STEP #5: Test project location
+# STEP #5: Test project location
 Developers can specify the location where the test project will be created by providing a system property called `testProjectLocation`. For example:
 ```
 task integrationTest(type: Test) {
@@ -69,7 +69,7 @@ systemProperties['testProjectLocation'] = project.hasProperty('testProjectLocati
 ./gradlew integrationTest -PtestProjectLocation=${env.HOME}/IdeaProjects/intellij-ui-test-projects/
 ```
 
-## Remote-robot IntelliJ instance logs
+# Remote-robot IntelliJ instance logs
 If developers want to view the remote-robot intellij instance logs, they can specify system property intellij_debug to save these logs to files, which will be stored inside $user.dir/intellij_debug folder.
 ```
 task integrationTest(type: Test) {
