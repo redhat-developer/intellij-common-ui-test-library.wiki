@@ -24,7 +24,7 @@ task integrationTest(type: Test) {
 
 ## STEP #3: Call UITestRunner.runIde method with ULTIMATE version.
 
-For exmaple:
+For exmaple to use IntelliJ IDEA Ultimate 2023.2:
 ```
 private static RemoteRobot robot;
 
