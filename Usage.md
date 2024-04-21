@@ -81,4 +81,4 @@ task integrationTest(type: Test) {
 }
 ```
 
-## Using IntelliJ IDEA Ultimate
+# Using IntelliJ IDEA Ultimate
