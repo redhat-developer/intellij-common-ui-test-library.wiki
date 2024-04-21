@@ -1,5 +1,3 @@
-
-# Quick setup
 The setup of this library is easy - just extend the **build.gradle** file as described in the following steps and you are ready to write your first UI test.
 
 ## STEP #1: Adding repositories
@@ -80,5 +78,3 @@ task integrationTest(type: Test) {
     ...
 }
 ```
-
-# Using IntelliJ IDEA Ultimate
