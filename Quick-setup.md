@@ -79,7 +79,7 @@ task integrationTest(type: Test) {
 }
 ```
 
-## Start and quit IntelliJ IDEA
+# Start and quit IntelliJ IDEA
 Use the following code to start IntelliJ before running the first UI test. The runIde() method not only starts the IDE for UI tests, it also returns reference to the Remote-Robot instance which will be useful later to access UI elements such as buttons, inputs etc.
 ```
 private static RemoteRobot robot;
@@ -98,7 +98,7 @@ public static void closeIde() {
 }
 ```
 
-## What next? Implement your first UI test!
+# What next? Implement your first UI test!
 After you manage to setup this library to your project and successfully start and quit IntelliJ IDEA, there is no more setup needed. Just start writing your UI tests! Here are some examples that will help you get started:
 
 ### Create your first fixture
@@ -107,13 +107,13 @@ Create an instance of a FlatWelcomeFrame class which allows you to access the 'W
 FlatWelcomeFrame flatWelcomeFrame = remoteRobot.find(FlatWelcomeFrame.class, Duration.ofSeconds(10));
 ```
 
-### Use the fixture to access UI
+## Use the fixture to access UI
 After you have the object, it can be used to access the UI - here is an example of clicking on the 'New Project' button:
 ```
 flatWelcomeFrame.createNewProject();
 ```
 
-### Use utilities
+## Use utilities
 This library provides several static utility methods for common actions. Here is an example of one useful transformation method:
 ```
 String contentListStr = TextUtils.listOfRemoteTextToString(contentList);
