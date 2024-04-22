@@ -33,3 +33,5 @@ public static void runIdeForUiTests() {
     robot = UITestRunner.runIde(IntelliJVersion.ULTIMATE_V_2023_2, 8580);
 }
 ```
+
+If you want to use IntelliJ IDEA Ultimate in GitHub Actions, don´t forget to encrypt the key file and in the job workflow do the decryption.
