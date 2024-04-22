@@ -34,4 +34,5 @@ public static void runIdeForUiTests() {
 }
 ```
 
+## Using IntelliJ IDEA Ultimate in GitHub Actions
 If you want to use IntelliJ IDEA Ultimate in GitHub Actions, don´t forget to encrypt the key file and in the job workflow do the decryption.
