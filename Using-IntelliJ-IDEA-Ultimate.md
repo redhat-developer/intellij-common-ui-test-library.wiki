@@ -22,7 +22,7 @@ task integrationTest(type: Test) {
 }
 ```
 
-## STEP #3: Call UITestRunner.runIde method with ULTIMATE version.
+## STEP #4: Call UITestRunner.runIde method with ULTIMATE version.
 
 For example to use IntelliJ IDEA Ultimate 2023.2:
 ```
